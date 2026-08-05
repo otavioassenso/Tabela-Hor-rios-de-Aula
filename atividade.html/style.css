@@ -1,0 +1,21 @@
+td{
+    color: black;
+}
+th{
+    background-color: purple;
+    color: aliceblue;
+}
+td,th{
+    padding: 10px;
+}
+h2{
+    text-align: left;
+    padding: 15px;
+    color: black;
+}
+table{
+    background-color: burlywood;
+}
+#intervalo{
+    background-color: aliceblue;
+}
